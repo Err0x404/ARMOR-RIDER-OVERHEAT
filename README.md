@@ -1,8 +1,20 @@
+<!-- 圖片置中 -->
+<p align="center">
+  <img src="./Pictures/50287cab.png" width="600" alt="Banner">
+</p>
 # ARMOR RIDER OVERHEAT
+<!-- 圖片置中 -->
+<p align="center">
+  <img src="./Pictures/50288cab.png" width="600" alt="Banner">
+</p>
 ### Armor Rider: Mag-Lev Vanguard | 4739 Bio-Mech Blockade War
 
 > High-Speed Action × Musou Horde Clearing × Mecha Transformation × Open Urban Stronghold Warfare
-
+<p align="center">
+  <img src="./Pictures/Vanguard.png" width="600" alt="Banner">
+  <img src="./Pictures/Hints2.png" width="600" alt="Banner">
+  <img src="./Pictures/Overpass.png" width="600" alt="Banner">
+</p>
 
 
 ---
