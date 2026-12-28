@@ -92,11 +92,6 @@ In the locked-down three-dimensional urban battlefield, you will:
 
 ## Download & Size
 
-
----
-
-## Download & Size
-
 | Platform | ZIP Download | Extracted | Status |
 | --- | --- | --- | --- |
 | Windows 64-bit | 331 MB | Approx. 500 MB | Measured |
