@@ -91,6 +91,30 @@ In the locked-down three-dimensional urban battlefield, you will:
 ---
 
 ## Download & Size
+
+
+---
+
+## Download & Size
+
+| Platform | ZIP Download | Extracted | Status |
+| --- | --- | --- | --- |
+| Windows 64-bit | 331 MB | Approx. 500 MB | Measured |
+| macOS | 340 MB | Approx. 520 MB | Estimated |
+| Linux 64-bit | 329 MB | Approx. 500 MB | Estimated |
+
+- Separate download packages per platform; no Unity installation required.
+- Recommended free disk space: **2 GB**.
+- Total across all three platforms: approx. **1.0 GB**.
+
+> Download links:
+> - Git Hub Releases
+> [https://github.com/Err0x404/ARMOR-RIDER-OVERHEAT/releases]
+
+> - itch.io
+> [itch.io — ARMOR RIDER OVERHEAT](https://shotersgamelife.itch.io/armor-rider-overheat)
+
+
 ---
 
 ## Worldview
@@ -135,22 +159,6 @@ In the locked-down three-dimensional urban battlefield, you will:
 
 ### Command Center
 `F1–F3` Select Rider｜`K` Weapon Config｜`M / N` Map & Mode｜`L` Language｜`F8` Music｜`F9–F11` Display Mode｜`ENTER` Launch
-
----
-
-## Download & Size
-
-| Platform | ZIP Download | Extracted | Status |
-| --- | --- | --- | --- |
-| Windows 64-bit | 331 MB | Approx. 500 MB | Measured |
-| macOS | 340 MB | Approx. 520 MB | Estimated |
-| Linux 64-bit | 329 MB | Approx. 500 MB | Estimated |
-
-- Separate download packages per platform; no Unity installation required.
-- Recommended free disk space: **2 GB**.
-- Total across all three platforms: approx. **1.0 GB**.
-
-> Download links: [itch.io — ARMOR RIDER OVERHEAT](https://shotersgamelife.itch.io/armor-rider-overheat)
 
 ---
 
