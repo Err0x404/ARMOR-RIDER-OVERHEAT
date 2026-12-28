@@ -179,10 +179,10 @@ Please include the following in Issues:
 ## Roadmap
 
 | Stage | Content |
-| --- | --- |
-| Beta v0.9 | Three-platform packaging, Command Center, 3D stronghold warfare, finishers, Patch / Mod menu |
-| Beta v1.0 | Asset compression, macOS / Linux real-device testing, balance adjustments |
-| Full Release | Player mods enabled, official update pipeline, more bosses and maps |
+| --- | ----- |
+| Beta v0.0.1 | Three-platform packaging, Command Center, 3D stronghold warfare, finishers, Patch / Mod menu |
+| Beta v0.0.1 | Asset compression, macOS / Linux real-device testing, balance adjustments |
+| Beta v0.0.1 | Player mods enabled, official update pipeline, more bosses and maps |
 
 ---
 
