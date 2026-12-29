@@ -90,13 +90,13 @@ In the locked-down three-dimensional urban battlefield, you will:
 
 ---
 
-## Download & Size
+## Download 
 
-| Platform | ZIP Download | Extracted | Status |
-| --- | --- | --- | --- |
-| Windows 64-bit | 331 MB | Approx. 500 MB | Measured |
-| macOS | 340 MB | Approx. 520 MB | Estimated |
-| Linux 64-bit | 329 MB | Approx. 500 MB | Estimated |
+| Platform | 
+| --- |
+| Windows 64-bit |
+| macOS |
+| Linux 64-bit |
 
 - Separate download packages per platform; no Unity installation required.
 - Recommended free disk space: **2 GB**.
@@ -122,38 +122,7 @@ In the locked-down three-dimensional urban battlefield, you will:
 | **Three Giant Bosses** | Optical Camo Chameleon, Viral Pulse Octopus, Corrosive Acid Mecha |
 
 ---
-
-## Controls
-※ Subject to actual in-game settings
-
-### Keyboard
-| Action | Key |
-| --- | --- |
-| Accelerate / Brake | W / S |
-| Steer | A / D |
-| Shoot | Space |
-| Mag-Lev / Tire Toggle | Shift |
-| Armor Transform | E |
-| Stunt Takedown | Q |
-| Mecha Finisher | F |
-| Musou Burst | R |
-| Pause | ESC |
-
-### PS5 / Xbox Gamepad
-| Action | Button |
-| --- | --- |
-| Throttle / Brake | R2 / L2 |
-| Steer | Left Stick |
-| Shoot | R1 |
-| Mag-Lev Toggle | L1 |
-| Armor Transform | △ / Y |
-| Stunt Takedown | ○ / B |
-| Mecha Finisher | ✕ / A |
-| Musou Burst | R3 |
-| Pause | Options / Start |
-
-### Command Center
-`F1–F3` Select Rider｜`K` Weapon Config｜`M / N` Map & Mode｜`L` Language｜`F8` Music｜`F9–F11` Display Mode｜`ENTER` Launch
+Language｜`F8` Music｜`F9–F11` Display Mode｜`ENTER` Launch
 
 ---
 
@@ -231,9 +200,8 @@ Please include the following in Issues:
 
 | Stage | Content |
 | --- | ----- |
-| Beta v0.0.1 | Three-platform packaging, Command Center, 3D stronghold warfare, finishers, Patch / Mod menu |
-| Beta v0.0.1 | Asset compression, macOS / Linux real-device testing, balance adjustments |
-| Beta v0.0.1 | Player mods enabled, official update pipeline, more bosses and maps |
+| Beta v0.0.2 | Fix bugs and improve the structure.
+| Beta v0.0.1 | Build the basic framework.
 
 ---
 
