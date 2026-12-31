@@ -13,6 +13,13 @@
 
 > High-Speed Action × Musou Horde Clearing × Mecha Transformation × Open Stronghold Warfare
 
+<!-- 圖片置中 -->
+<p align="center">
+  <img src="./Pictures/Hints2.png" width="600">
+  <img src="./Pictures/Overpass.png" width="600">
+  <img src="./Pictures/Vanguard.png" width="600">
+</p>
+
 ---
 
 ## About the Game
@@ -272,7 +279,8 @@ Example `mod.json`:
 ## CREDITS
 
 **Development**
-- ARMOR RIDER OVERHEAT development team.
+
+- ARMOR RIDER OVERHEAT — developed by **Shoter's Game Life** (solo developer).
 
 **AI-Assisted Tools**
 - AI tools were used for code generation, documentation, concept art, and some asset assistance. All outputs were reviewed and integrated by humans.
