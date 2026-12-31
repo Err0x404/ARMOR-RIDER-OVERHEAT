@@ -1,11 +1,17 @@
 
 
 # ARMOR RIDER OVERHEAT
-<!-- 圖片置中 -->
-<p align="center">
-  <img src="./Pictures/50287cab.png" width="600">
-  <img src="./Pictures/50288cab.png" width="600">
-</p>
+<table align="center">
+  <tr>
+    <td width="50%" align="center">
+      <img src="./Pictures/50287cab.png" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="./Pictures/50288cab.png" width="100%">
+    </td>
+  </tr>
+</table>
+<br>
 
 # ARMOR RIDER OVERHEAT
 
@@ -13,12 +19,24 @@
 
 > High-Speed Action × Musou Horde Clearing × Mecha Transformation × Open Stronghold Warfare
 
-<!-- 圖片置中 -->
-<p align="center">
-  <img src="./Pictures/Hints2.png" width="600">
-  <img src="./Pictures/Overpass.png" width="600">
-  <img src="./Pictures/Vanguard.png" width="600">
-</p>
+<table align="center">
+  <tr>
+    <td width="50%" align="center">
+      <img src="./Pictures/Hints2.png" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="./Pictures/Overpass.png" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./Pictures/Vanguard.png" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="./Pictures/rNWmaH.png" width="100%">
+    </td>
+  </tr>
+</table>
 
 ---
 
