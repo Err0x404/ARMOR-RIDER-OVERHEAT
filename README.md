@@ -7,15 +7,11 @@
   <img src="./Pictures/50288cab.png" width="600">
 </p>
 
+# ARMOR RIDER OVERHEAT
+
 ### Armor Rider: Mag-Lev Vanguard | 4739 Bio-Mech Blockade War
 
-> High-Speed Action × Musou Horde Clearing × Mecha Transformation × Open Urban Stronghold Warfare
-<p align="center">
-  <img src="./Pictures/Vanguard.png" width="600" alt="Banner">
-  <img src="./Pictures/Hints2.png" width="600" alt="Banner">
-  <img src="./Pictures/Overpass.png" width="600" alt="Banner">
-</p>
-
+> High-Speed Action × Musou Horde Clearing × Mecha Transformation × Open Stronghold Warfare
 
 ---
 
@@ -25,7 +21,8 @@ In the year **4739**, general-purpose AI was maliciously rewritten by anti-techn
 
 Extreme environmentalist, anti-technology, and naturalist organizations obstruct rescue efforts amid the chaos. With the military's main forces paralyzed, scientists are forced to deploy **VANGUARD**, an unfinished next-generation mag-lev heavy bike and transforming armor, onto the battlefield.
 
-In the locked-down three-dimensional urban battlefield, you will:
+In the locked-down battlefield, you will:
+
 - Ride the mag-lev heavy bike and ram through hordes of Bio-Mechs
 - Overheat into tire mode and use cooling cores to restore mag-lev
 - Transform into full-coverage armor for mecha suppression finishers
@@ -36,13 +33,15 @@ In the locked-down three-dimensional urban battlefield, you will:
 
 ## Key Features
 
-- **Three-Layer 3D Battlefield**: L3 Elevated Highway / L2 Expressway / L1 Ground Maze, connected by ramps, broken bridges, and skybridges.
+- **Three Battlefields**: City (three-layer 3D: elevated highway / expressway / ground maze), Industrial Zone (eight venues from furnace hall to container harbor), and Underground (six segments from sewer to abandoned shelter).
+- **Campaign Routes**: Track / Maze / Stronghold stages chained across venues in random combination, with rotating weather and time of day. Indoor areas are isolated from rain and snow.
+- **Four Riders**: Blue, Black, Green, and Red — each with two dedicated weapons. The red rider fights with dual pistols and dual blades instead of a main weapon.
 - **Three-Mode Combat**: Mag-Lev Bike (high-speed ramming), Tire Bike (cooling melee), Armor Mode (suppression finishers).
-- **Open Stronghold Warfare**: Enemy strongholds continuously spawn swarms, allied soldiers hold the line, NPC armies clash, and neutral strongholds can be captured.
-- **Mecha Suppression Finishers**: Disarm, core paralysis, shockwave armor-breaking, and zero-range overload strikes.
-- **Six Guaranteed Drops**: Ammo, HP Canister, Shield Canister, Max HP Up, Max Shield Up, Bullet Damage Up.
-- **Boosted Stats**: Ammo ×20, HP ×3, Shield ×3.
-- **Patch / Mod System**: Built-in update pack and mod management in Settings; player mod loading is disabled by default in Beta.
+- **Core Overload**: A full core auto-triggers overload, turning weapon fire into energy rounds.
+- **Mechanical Mobile Tank**: Airdrops folded and unfolds on landing. Summon your own tank in Survival.
+- **Open Stronghold Warfare**: Enemy strongholds continuously spawn swarms, allied soldiers hold the line, and neutral strongholds can be captured.
+- **Modes & Difficulty**: Track, Maze, Stronghold, Survival, and Simulation Room; Easy / Normal / Hard across all modes.
+- **Patch / Mod System**: Built-in update pack and mod management in Settings. Older Patch packs still load on newer versions.
 
 ---
 
@@ -52,77 +51,74 @@ In the locked-down three-dimensional urban battlefield, you will:
 | --- | --- |
 | **VANGUARD** | Unfinished mag-lev heavy bike + transforming armor, the player's machine |
 | **Green Falcon Squad** | Military-green light jump troopers, allies for line defense and airdrop reinforcement |
-| **Bio-Mech** | Rogue AI + bio-mechanical hybrid swarm (primarily represented through mechanical and energy cores) |
-| **Three Giant Bosses** | Optical Camo Chameleon, Viral Pulse Octopus, Corrosive Acid Mecha |
+| **Bio-Mech** | Rogue AI + bio-mechanical hybrid swarm |
+| **Giant Bosses** | Optical Camo Chameleon, Viral Pulse Octopus, Corrosive Acid Mecha, and more |
 
 ---
 
 ## Controls
-※ Subject to actual in-game settings
 
-### Keyboard
+※ Subject to actual in-game settings. Most actions can be rebound in Settings.
+
+### Keyboard / Mouse
+
 | Action | Key |
 | --- | --- |
-| Accelerate / Brake | W / S |
-| Steer | A / D |
-| Shoot | Space |
-| Mag-Lev / Tire Toggle | Shift |
-| Armor Transform | E |
-| Stunt Takedown | Q |
-| Mecha Finisher | F |
-| Musou Burst | R |
+| Move / Steer | WASD |
+| Camera | Mouse |
+| Shoot / Attack | Left Mouse / Space |
+| Aim | Right Mouse |
+| Melee / Finisher | Q |
+| Guard / Parry | O |
+| Roll / Dodge | Ctrl |
+| Jet | Hold Shift |
+| Sprint | Hold Alt |
+| Armor Transform | E / Tab |
+| Switch Weapon | T / Mouse Wheel |
+| Throw Grenade | G |
 | Pause | ESC |
 
 ### PS5 / Xbox Gamepad
+
+Layout temporarily follows Warhammer 40,000: Space Marine 2. Rumble supported on Windows with adjustable intensity.
+
 | Action | Button |
 | --- | --- |
-| Throttle / Brake | R2 / L2 |
-| Steer | Left Stick |
-| Shoot | R1 |
-| Mag-Lev Toggle | L1 |
-| Armor Transform | △ / Y |
-| Stunt Takedown | ○ / B |
-| Mecha Finisher | ✕ / A |
-| Musou Burst | R3 |
+| Shoot | RT / R2 |
+| Aim | LT / L2 |
+| Melee / Finisher | RB / R1 |
+| Jet | LB / L1 |
+| Guard / Parry | B / ○ |
+| Roll / Dodge | A / ✕ |
+| Armor Transform | X / □ |
+| Switch Weapon | Y / △ |
+| Sprint | L3 |
+| Pause | MENU / OPTIONS |
 
 ### Command Center
-`F1–F3` Select Rider｜`K` Weapon Config｜`M / N` Map & Mode｜`L` Language｜`F8` Music｜`F9–F11` Display Mode｜`ENTER` Launch
+
+`K` Weapon Config｜`J` Character Loadout｜`F8` Music｜`F9–F11` Display Mode｜`ENTER` Launch
 
 ---
 
-## Download 
+## Download
 
-| Platform | 
-| --- |
-| Windows 64-bit |
-| macOS |
-| Linux 64-bit |
+| Platform | Package |
+| --- | --- |
+| Windows 64-bit | approx. 840 MB |
+| macOS | approx. 850 MB |
+| Linux 64-bit | approx. 840 MB |
 
 - Separate download packages per platform; no Unity installation required.
-- Recommended free disk space: **2 GB**.
-- Total across all three platforms: approx. **1.0 GB**.
+- Extract fully before launching; keep the data folder next to the executable.
+- Recommended free disk space: **2 GB** per platform.
+- macOS build is not notarized; if blocked, right-click to open or allow it in Privacy & Security.
+- Linux: run `chmod +x` on the executable if needed.
 
 > Download links:
-> - Git Hub Releases
-> [https://github.com/Err0x404/ARMOR-RIDER-OVERHEAT/releases]
-
-> - itch.io
-> [itch.io — ARMOR RIDER OVERHEAT](https://shotersgamelife.itch.io/armor-rider-overheat)
-
-
----
-
-## Worldview
-
-| Faction | Description |
-| --- | --- |
-| **VANGUARD** | Unfinished mag-lev heavy bike + transforming armor, the player's machine |
-| **Green Falcon Squad** | Military-green light jump troopers, allies for line defense and airdrop reinforcement |
-| **Bio-Mech** | Rogue AI + bio-mechanical hybrid swarm (primarily represented through mechanical and energy cores) |
-| **Three Giant Bosses** | Optical Camo Chameleon, Viral Pulse Octopus, Corrosive Acid Mecha |
-
----
-Language｜`F8` Music｜`F9–F11` Display Mode｜`ENTER` Launch
+>
+> - GitHub Releases: https://github.com/Err0x404/ARMOR-RIDER-OVERHEAT/releases
+> - itch.io: https://shotersgamelife.itch.io
 
 ---
 
@@ -142,23 +138,9 @@ Language｜`F8` Music｜`F9–F11` Display Mode｜`ENTER` Launch
 
 ## Development Log
 
-- Basic game prototype has been built; continuous updates and refinement are ongoing.
-- Beta v0.0.1 Content:
-  - [x] Command Center rider selection (Blue / Black / Green)
-  - [x] Three-layer 3D map and stronghold topology
-  - [x] Continuous enemy stronghold spawning
-  - [x] Ally line defense and airdrop reinforcement
-  - [x] Three-mode switching and overheat cooling
-  - [x] Six guaranteed drops
-  - [x] Ammo ×20, HP ×3
-  - [x] Finisher system (Blade Killer disarm)
-  - [x] Boss red warning and placeholder battle
-  - [x] PS5 / Xbox gamepad support and haptics
-  - [x] Traditional Chinese / English
-  - [x] Patch / Mod settings menu (Mod loading disabled by default)
-  - [ ] macOS / Linux real-device testing
-  - [ ] Asset compression optimization
-  - [ ] Player mod loading enabled
+- **Beta v0.0.2c** — Industrial Zone and Underground battlefields, campaign routes, fourth rider (Red), mechanical mobile tank, Core Overload, weather/time system, difficulty levels, Simulation Room, rebuilt HUD and command center, true 3D scene restoration.
+- **Beta v0.0.2a** — Core architecture fixes: URP migration, control layout rework, combat flow fixes, new HUD, weather system.
+- **Beta v0.0.1** — Initial public prototype: command center, three-layer map, stronghold warfare, three-mode switching, finisher system, Patch / Mod menu.
 
 ---
 
@@ -166,11 +148,10 @@ Language｜`F8` Music｜`F9–F11` Display Mode｜`ENTER` Launch
 
 Access via **Settings → PATCH / MOD**:
 
-- **Check for Updates**: Compare official version and read `.arpatch` files from `/Patches/`.
+- **Backward Compatible**: Older Patch packs still load on newer versions.
 - **Apply Patch**: Verify signature and SHA256 before applying; abort automatically on failure.
 - **Mod Management**: Scan `/Mods/`; loading is disabled by default in Beta.
-- **Security Restrictions**: Only Prefabs / models / materials / audio / JSON are allowed; C# scripts are prohibited.
-- **Version Check**: Warn if `gameVersion` does not match.
+- **Security Restrictions**: Only data packs (values, textures, JSON) are allowed; C# scripts and binaries are prohibited.
 - **Log**: `Logs/mod_loader.log`.
 - **Paths**: Windows uses the folder next to the executable; macOS / Linux use the user config directory. The UI displays the actual path.
 
@@ -178,17 +159,18 @@ Access via **Settings → PATCH / MOD**:
 
 ## Known Issues
 
-- macOS / Linux sizes are estimates; real-device builds have not yet been tested.
-- Some VFX and audio are placeholder assets.
-- Low-end GPUs may drop frames when many enemies are on screen.
-- Player mod loading is disabled during Beta.
-- Assets account for about 87% of the package; texture, model, and audio compression optimizations are planned.
+- Beta is still in active development; content and balance will keep changing.
+- macOS / Linux builds are pending real-device testing; the macOS build is not notarized.
+- Gamepad layout and rumble are pending full real-device verification.
+- Some animation fluidity and visual details are still being polished.
+- Assets account for most of the package size; compression optimization is planned.
 
 ---
 
 ## Reporting Issues
 
 Please include the following in Issues:
+
 - Platform and OS version
 - Hardware specs
 - Steps to reproduce
@@ -199,36 +181,32 @@ Please include the following in Issues:
 ## Roadmap
 
 | Stage | Content |
-| --- | ----- |
-| Beta v0.0.2 | Fix bugs and improve the structure.
-| Beta v0.0.1 | Build the basic framework.
+| --- | --- |
+| Beta v0.0.2c | Industrial / Underground battlefields and campaign routes |
+| Beta v0.0.2a | Fix bugs and improve the structure |
+| Beta v0.0.1 | Build the basic framework |
 
 ---
 
 ## License & Rating
 
 ### Rating
-- **Rating: All Ages (suitable for children and teenagers)**
-- Content consists of sci-fi mecha, mag-lev vehicles, bio-mechanical swarms, and action combat.
-- No gore, dismemberment, or adult content; combat is represented with mechanical sparks, energy effects, and knockback.
-- Suitable for children and teenagers; parents are encouraged to review controls and difficulty with younger players.
+
+- **Rating: All Ages** — sci-fi mecha action, no gore or adult content.
+- Combat is represented with mechanical sparks, energy effects, and knockback.
 
 ### License
+
 - **Game Client**: All Rights Reserved.
-- **Mod Development Allowed**: Per the Mod Policy and EULA below, players may create and share character, map, weapon, material, and audio mods.
-- **Prohibited**:
-  - Do not reverse engineer, modify, or distribute the game executable.
-  - Mods must not contain C# scripts or core game code.
-  - Do not sell mods or use them commercially (unless written permission is obtained).
-  - Do not remove copyright notices or impersonate official content.
-- **Mod Copyright**: Mod creators retain copyright to their original assets; the official team reserves the right to adjust mod interfaces and compatibility.
-- **Patch / Mod Loading**: Player mod loading is disabled by default during Beta and will be enabled in the full release via `PATCH & MOD`.
+- **Mod Development Allowed**: Per the Mod Policy and EULA, players may create and share character, map, weapon, material, and audio mods.
+- **Prohibited**: Reverse engineering or distributing the game executable; mods containing C# scripts or core game code; selling mods without written permission; removing copyright notices or impersonating official content.
+- **Mod Copyright**: Mod creators retain copyright to their original assets.
 
 ### AI-Assisted Development Statement
-- This project uses **AI-assisted tools** during development (including code generation, documentation, concept art, and some asset assistance).
+
+- This project uses **AI-assisted tools** during development (code generation, documentation, concept art, and some asset assistance).
 - All AI-generated content is reviewed, modified, and integrated by humans; final design and quality are the responsibility of the development team.
-- Third-party AI-generated assets will be credited with source and license in the CREDITS section below.
-- This project does not guarantee that AI-assisted content is error-free; player reports will be addressed in future updates.
+- Third-party AI-generated assets are credited with source and license in CREDITS.
 
 ---
 
