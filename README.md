@@ -204,7 +204,7 @@ Please include the following in Issues:
 
 ### License
 
-- **Game Client**: All Rights Reserved.
+- **Game Client**: Shoter's Game Life. All Rights Reserved.
 - **Mod Development Allowed**: Per the Mod Policy and EULA, players may create and share character, map, weapon, material, and audio mods.
 - **Prohibited**: Reverse engineering or distributing the game executable; mods containing C# scripts or core game code; selling mods without written permission; removing copyright notices or impersonating official content.
 - **Mod Copyright**: Mod creators retain copyright to their original assets.
@@ -258,21 +258,7 @@ Example `mod.json`:
 
 ## CHANGELOG
 
-**Beta v0.0.1**
-- Initial public prototype release.
-- Added Command Center rider selection (Blue / Black / Green).
-- Added three-layer 3D map and stronghold topology.
-- Added continuous enemy stronghold spawning.
-- Added ally line defense and airdrop reinforcement.
-- Added three-mode switching and overheat cooling.
-- Added six guaranteed drops (Ammo, HP Canister, Shield Canister, Max HP Up, Max Shield Up, Bullet Damage Up).
-- Adjusted stats: Ammo ×20, HP ×3, Shield ×3.
-- Added mecha finisher system (Blade Killer disarm).
-- Added Boss red warning and placeholder battle.
-- Added PS5 / Xbox gamepad support and haptics.
-- Added Traditional Chinese / English.
-- Added Patch / Mod settings menu (Mod loading disabled by default).
-- Known limitations: macOS / Linux builds are estimated and pending real-device testing; some VFX and audio are placeholders; asset compression optimization planned.
+- Full release notes for each version: https://github.com/Err0x404/ARMOR-RIDER-OVERHEAT/releases
 
 ---
 
